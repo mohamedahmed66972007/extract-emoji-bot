@@ -14,7 +14,7 @@ import numpy as np
 #   بوت استخراج الإيموجي من الصور
 # ==========================================
 
-TOKEN = os.getenv("DISCORD_TOKEN", "MTQ5ODg2MDYzNTM5MDM0NTI5Ng.G5wW20.3qrY-zSvGbl9KACKJLspXju6NyP-PWUuXYTZVI")
+TOKEN = os.getenv("DISCORD_TOKEN", "MTQ5ODg2MDYzNTM5MDM0NTI5Ng.G4UqKO.-7H29FehwBnTrlP5ncgNGuhIpTr7T3THrzQ0WI")
 
 intents = discord.Intents.default()
 intents.message_content = True
